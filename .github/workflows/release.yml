@@ -206,6 +206,10 @@ jobs:
   # keeps the dispatch under our PAT.
   dispatch-docker:
     needs: release
+    # The Docker image build lives in another repository and needs a PAT plus
+    # repository variables. Skip it instead of failing when the target
+    # has neither configured.
+    if: ${{ vars.DOCKER_RELEASE_REPOSITORY != '' }}
     runs-on: ubuntu-latest
     environment: SnowLuma
     steps:

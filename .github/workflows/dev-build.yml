@@ -198,7 +198,7 @@ jobs:
   # downstream build pulls THIS run's hand-off artifact instead of a Release.
   dispatch-dev-docker:
     needs: [build]
-    if: github.ref == 'refs/heads/dev'
+    if: ${{ github.ref == 'refs/heads/dev' && vars.DOCKER_RELEASE_REPOSITORY != '' }}
     runs-on: ubuntu-latest
     environment: SnowLuma
     permissions:
