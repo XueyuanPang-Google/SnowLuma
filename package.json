@@ -12,6 +12,7 @@
     "build:mcp": "pnpm --filter @snowluma/mcp build",
     "build:all": "pnpm --filter @snowluma/core build:all && pnpm --filter @snowluma/sdk build && pnpm --filter @snowluma/mcp build && pnpm --filter @snowluma/ui build && pnpm --filter webui build",
     "check:release-layout": "node tools/check-release-layout.mjs",
+    "gen:docs": "pnpm --filter @snowluma/onebot gen:docs",
     "dev": "pnpm --filter @snowluma/core dev",
     "dev:mode": "cd dist && cross-env SNOWLUMA_DEV_MODE=1 SNOWLUMA_DEV_WEBUI=1 node index.mjs",
     "dev:web": "pnpm --filter webui dev",

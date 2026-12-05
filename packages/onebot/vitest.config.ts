@@ -13,7 +13,7 @@ export default defineConfig({
   // OneBot tests resolve identically.
   plugins: [protobufVitePlugin()],
   test: {
-    include: ['tests/**/*.test.ts'],
+    include: ['tests/**/*.test.ts', 'scripts/**/*.test.ts'],
     setupFiles: ['./tests/setup.ts'],
     // Per-RoadMap-#5 bench files live in `bench/*.bench.ts`. Use the
     // vitest `--mode bench` (via `pnpm bench`) to pick them up; default

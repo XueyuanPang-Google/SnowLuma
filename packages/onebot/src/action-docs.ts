@@ -62,7 +62,6 @@ export function renderActionDocsMarkdown(docs: readonly ActionDoc[] = collectAct
     '> 覆盖完整声明式 Action registry；保留的 raw `.handle_quick_operation` / `.handle_quick_operation_async` handler 不生成文档。',
     '',
     `共 ${docs.length} 个声明式 action。`,
-    '',
-  ];
-  return header.concat(docs.map(renderAction)).join('\n') + '\n';
+  ].join('\n');
+  return `${header}\n\n${docs.map(renderAction).join('\n\n')}\n`;
 }

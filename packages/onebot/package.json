@@ -103,6 +103,7 @@
   },
   "scripts": {
     "test": "vitest run",
+    "gen:docs": "vitest run scripts/gen-docs.test.ts",
     "bench": "vitest bench --run",
     "typecheck": "tsc --noEmit"
   },
